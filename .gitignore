@@ -1,0 +1,12 @@
+venv/
+.env
+
+*.db
+
+__pycache__/
+*.py[cod]
+*.pyd
+.DS_Store
+
+.vscode/
+.idea/
